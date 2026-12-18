@@ -1,0 +1,1000 @@
+8010064	Britz	WBR
+8010066	Bützow	WB
+8010067	Bufleben	UBF
+8010069	Calau (Niederlausitz)	BC
+8010070	Calbe (Saale) Ost	LCBO
+8010071	Calbe (Saale) West	LCBW
+8010072	Coswig (b Dresden)	DCW
+8010073	Cottbus Hbf	BCS
+8010074	Cranzahl	DCR
+8010076	Delitzsch unt Bf	LDL
+8010077	Dessau Hbf	LD
+8010078	Deuben (b Zeitz)	LDB
+8010079	Doberlug-Kirchhain	BDK,BDKO,BDKOB,BDKU,BDKUB
+8010080	Döbeln Hbf	DDE
+8010081	Döllstädt	UDST
+8010084	Gnadau	LGND
+8010085	Dresden Hbf	DH
+8010086	Magdeburg-Rothensee	LMR,LMRH
+8010088	Dresden-Klotzsche	DKT
+8010089	Dresden-Neustadt	DN,DN A
+8010091	Dürrröhrsdorf	DRR
+8010092	Ebersbach (Sachs)	DEB
+8010093	Eberswalde Hbf	WE
+8010094	Eibau	DEIB
+8010095	Eilenburg	LEG
+8010096	Eilsleben (b Magdeburg)	LEI
+8010097	Eisenach Hbf	UEI
+8010099	Elsterwerda	BEW
+8010100	Elsterwerda-Biehla	BEB
+8010101	Erfurt Hbf	UE,UE P
+8010102	Erfurt Nord	UEN
+8010103	Falkenberg (Elster)	LF,LF O,LF U
+8010105	Eisenach Opelwerk	UEIP
+8010106	Falkenstein (Vogtl)	DFA
+8010108	Flöha	DFL
+8010109,8089486	Schönefeld (bei Berlin)	BFHS,BFLH
+8010110	Förtha (Kr Eisenach)	UF
+8010111	Forst (Lausitz)	BFO
+8010113	Frankfurt (Oder)	BFP
+8010115	Freiberg (Sachs)	DFR
+8010116	Freital-Hainsberg	DFH,DHG
+8010117	Templin Stadt	WTV
+8010118	Fröttstädt	UFT
+8010119	Frose	LFE
+8010120	Fürstenwalde (Spree)	BFUW
+8010121	Geestgottberg	LGG
+8010122	Geithain	LGH
+8010123	Genthin	LGN
+8010124	Reinsdorf (b Artern)	URD
+8010125	Gera Hbf	UG
+8010126	Gera Süd	UGS
+8010128	Flöha-Plaue	DFLP
+8010129	Glauchau (Sachs)	DGL
+8010130	Glauchau-Schönbörnchen	DGLS
+8010131	Görlitz	DG
+8010133	Jena-Göschwitz	UGW
+8010134	Gößnitz	DGZ
+8010136	Gotha	UGO
+8010137	Gräfenroda	UGD
+8010139	Greifswald	WGW
+8010140	Greiz	UGR
+8010141	Grevesmühlen	WGV
+8010142	Grimmenthal	UGM
+8010144	Großbothen	DGR
+8010145	Großheringen	UGH
+8010146	Großkorbetha	LGC
+8010150	Grunow (Niederlausitz)	BGRU
+8010151	Güsen (Kr Genthin)	LGSN
+8010152	Güsten	LGT
+8010153	Güstrow	WG
+8010154	Güterglück	LGK
+8010155	Halle MESSE	LHME
+8010156	Hagenow Land	WHL
+8010157	Halberstadt Hbf	LHB
+8010158	Haldensleben	LHL
+8010159	Halle (Saale) Hbf	LH,LHA,LHG
+8010160	Halle-Neustadt	LHN
+8010161	Eilenburg Ost	LEGO,LEGOB
+8010162	Halle-Ammendorf	LHAD,LHADB
+8010163	Heidenau	DHD
+8010166	Herlasgrün	DHN
+8010168	Hettstedt	LHE
+8010169	Heudeber-Danstedt	LHR
+8010170	Hockeroda	UHR
+8010171	Hosena	BHC
+8010172	Hohenwulsch	LHWU
+8010173	Holthusen	WHO
+8010174	Horka	BHOR,BHR
+8010175	Neuruppin Rheinsberger Tor	WNRR
+8010176	Hornstorf	WHOR
+8010177	Hoyerswerda	BHW
+8010178	Ilmenau	UI
+8010179	Jatznick	WJK
+8010182	Jüterbog	BJUE
+8010183	Sedlitz Ost	BSEO
+8010184	Chemnitz Hbf	DC
+8010185	Chemnitz Süd	DCD,DCS
+8010186	Leipzig Karlsruher Straße	LKRS
+8010189	Küstrin-Kietz	BKI
+8010191	Klostermansfeld	LKM
+8010193	Königs Wusterhausen	BKW
+8010194	Könnern	LKO
+8010195	Köthen	LK
+8010196	Crossen (a d Elster)	UKS
+8010198	Kühnhausen	UKU
+8010199	Lalendorf	WLD
+8010201	Langhagen	WLG
+8010202	Lehndorf (Kr Altenburg)	DLH
+8010203	Leinefelde	UL
+8010204	Klostermansfeld Randsiedlung	LKMR
+8010205,8089318,8098205	Leipzig Hbf	LL,LL T
+8010206	Leipzig-Connewitz	LLC
+8010207	Leipzig-Leutzsch	LLEL
+8010208	Leipzig-Paunsdorf	LLPD,LLPDH
+8010209	Leipzig-Plagwitz	LLP
+8010210	Lietzow (Rügen)	WLI
+8010212	Löbau (Sachs)	DL
+8010213	Löcknitz	WLK
+8010214	Löwenberg (Mark)	WLO
+8010215	Ludwigsfelde	BLF
+8010216	Ludwigslust	WL
+8010217	Lübben (Spreewald)	BLB
+8010220	Lübbenau (Spreewald)	BLN
+8010222	Lutherstadt Wittenberg Hbf	LW
+8010224	Magdeburg Hbf	LM
+8010226	Magdeburg-Neustadt	LMN
+8010227	Malchin	WMA
+8010228	Markkleeberg-Großstädteln	LMAG
+8010229	Mehltheuer	DMEH
+8010230	Meiningen	UM
+8010231	Meinsdorf	LMEI
+8010232	Merseburg Hbf	LMG
+8010233	Michendorf	BMIP
+8010234	Mittelherwigsdorf (Sachs)	DMHD
+8010235	Mühlhausen (Thür)	UMH
+8010236	Müncheberg (Mark)	BMB
+8010238	Narsdorf	LNA
+8010239	Nauen	BNAU
+8010240	Naumburg (Saale) Hbf	UNM
+8010241	Neubrandenburg	WN
+8010242	Neudietendorf	UND
+8010243	Neukieritzsch	LNK
+8010244	Neumark (Sachs)	DNM
+8010246	Neuruppin West	WNR,WNRW
+8010248	Neustadt (Dosse)	WNS
+8010249	Neustadt (Sachs)	DNE
+8010250	Neustrelitz Hbf	WNT
+8010253	Niederwiesa	DNR
+8010254	Nienhagen (b Halberstadt)	LNHG
+8010255,8089185	Berlin Ostbahnhof	BHF,BOSB
+8010256	Nordhausen	UN
+8010259	Oberoderwitz	DOZ
+8010260	Obstfelderschmiede	UOFM
+8010261	Oebisfelde	LOE
+8010264	Orlamünde	UO
+8010266	Oschersleben (Bode)	LO
+8010267	Parchim	WPM
+8010268	Pasewalk	WP
+8010269	Pegau	LPG
+8010270	Pockau Strobelmühle	DSTM
+8010272	Pirna	DPI
+8010273	Plaaz	WPZ
+8010274	Plaue (Thür)	UPL
+8010275	Plauen (Vogtl) ob Bf	DP
+8010277	Pockau-Lengefeld	DPF
+8010279	Potsdam Pirschheide	BPDP,BPDPO
+8010280	Potsdam Charlottenhof	BPDC
+8010281	Pratau	LPT
+8010282	Prenzlau	WPL
+8010284	Priemerburg	WPI
+8010285	Priestewitz	DPR
+8010287	Pritzwalk	WPR
+8010288	Probstzella	UPR
+8010290	Quedlinburg	LQB
+8010291	Querfurt	LQ
+8010292	Radebeul Ost	DRB,DRB B
+8010293	Radebeul-Kötzschenbroda	DRBK,DRBW
+8010296	Rathenow	LRW
+8010297	Riesa	DR
+8010299	Röblingen am See	LRN
+8010300	Rövershagen	WRV
+8010301	Ronneburg (Thür)	DRON
+8010302	Roßlau (Elbe)	LR,LRP
+8010304	Rostock Hbf	WR
+8010305	Rottenbach	URTB
+8010306	Rudolstadt (Thür)	UR
+8010307	Rudolstadt-Schwarza	URS
+8010308	Ruhland	BRU
+8010309	Saalfeld (Saale)	US
+8010310	Salzwedel	LSW
+8010311	Sandersleben (Anh)	LSL
+8010312	Sangerhausen	USG
+8010315	Schmalkalden	USM
+8010317	Schönberg (Vogtl)	DSB
+8010318	Schönebeck (Elbe)	LSB
+8010321	Schönhausen (Elbe)	LSH
+8010322	Schwaan	WSN
+8010323	Schwarzenberg (Erzgeb)	DSC
+8010324	Schwerin Hbf	WS
+8010325	Schwerin-Görries	WSGN,WSGR
+8010327	Senftenberg	BSN
+8010328	Sömmerda	USD
+8010329	Sondershausen	USH
+8010330	Spremberg	BSP
+8010331	St Egidien	DEG
+8010332	Staßfurt	LSF
+8010333	Steinpleis	DSPH
+8010334	Stendal Hbf	LS
+8010335	Stendal-Stadtsee	LSS
+8010336	Plauen (Vogtl)-Straßberg	DSRB
+8010338	Stralsund Hbf	WSR
+8010339	Strasburg (Uckerm)	WSB
+8010341,8089187	Strausberg	BST,BSTV
+8010342	Straußfurt	USF
+8010343	Stumsdorf	LSTF
+8010345	Suhl	USL
+8010347	Templin	WT
+8010348	Teterow	WTE
+8010349	Teuchern	UTEU
+8010350	Themar	UTH
+8010351	Torgau	LTG
+8010352	Triptis	UTR
+8010353	Luckau-Uckro	BUK
+8010354	Unterlemnitz	UUTL
+8010355	Velgast	WV
+8010357	Guben	BGU
+8010359	Waldheim	DWA
+8010360	Walthersdorf (Erzgeb)	DWF
+8010361	Waren (Müritz)	WWR
+8010364	Wegeleben	LWEG
+8010365	Weida	UWE
+8010366	Weimar	UWM
+8010367	Weischlitz	DWS
+8010368	Weißenfels	UW
+8010370	Weißwasser (Oberlausitz)	BWW
+8010371	Werbig	BWR,BWRO,BWRU
+8010372	Werdau	DWR
+8010373	Werder (Havel)	BWE
+8010374	Wernigerode Hbf	LWD
+8010375	Wernshausen	UWH
+8010376	Wiesenburg (Mark)	BWG
+8010377	Potsdam Park Sanssouci	BWP
+8010378	Wilhelmshorst	BWHO
+8010379	Wilkau-Haßlau	DWI
+8010380	Wilthen	DWT
+8010381	Wismar	WWI
+8010382	Wittenberge	WW
+8010383	Wittgensdorf ob Bf	DWIO
+8010384	Wittstock (Dosse)	WWK
+8010385	Wolkramshausen	UWK
+8010386	Wriezen	BWRZ
+8010387	Wünschendorf (Elster)	UWF
+8010388	Wüstenbrand	DWD
+8010389	Wustermark	BWUS
+8010390	Zeitz	LZ
+8010391	Zella-Mehlis	UZL
+8010393	Zittau	DZ
+8010395	Zossen	BZO
+8010396	Züssow	WZS
+8010397	Zwickau (Sachs) Hbf	DZW
+8010398	Zwotental	DZA
+8010399	Fürstenberg (Havel)	WF
+8010400	Neukirch (Lausitz) West	DNKW
+8010403,8089165	Berlin-Charlottenburg	BCHB,BCHS
+8010404,8089083	Berlin-Spandau	BSPA,BSPD
+8010405,8089190	Berlin-Wannsee	BWS,BWSS
+8010406,8089046	Berlin Zoologischer Garten	BZOO,BZOS
+8011003,8089188	Ahrensfelde	BAF,BAHR
+8011004	Ahrensfelde Friedhof	BAFR
+8011005	Ahrensfelde Nord	BAFN
+8011011	Alt Hüttendorf	WAHU
+8011014	Alt Rosenthal	BARO
+8011016	Altdöbern	BAD
+8011017	Altefähr	WAF
+8011018	Altenbach	LALT
+8011019	Kurort Altenberg (Erzgeb)	DAG
+8011025	Altentreptow	WATR
+8011027	Altenwillershagen	WALW
+8011028	Altersbach	UACH
+8011029	Ammern	UAMM
+8011031	Althof	WAH
+8011033	Altmittweida	DAMD
+8011034	Altranft	BART
+8011038	Amsdorf	LAMS
+8011039	Amtshainersdorf	DAMH
+8011041,8089113	Berlin-Lichterfelde Ost	BLIH,BLIO
+8011042	Angern-Rogätz	LANG
+8011043	Angersdorf	LAG
+8011044	Anklam	WAK
+8011045	Annaberg-Buchholz Mitte	DABM
+8011046	Berlin-Karow	BKAR,BKRW
+8011047	Annaberg-Buchholz unt Bahnhof	DABU
+8011048	Annaburg	LAB
+8011049	Antonsthal	DATL
+8011051	Apolda	UAP
+8011053	Arensdorf (b Köthen)	LAF
+8011054	Arenshausen	UAR
+8011055	Arnstadt Süd	UASD
+8011057	Auehütte	UAE
+8011058	Jena Saalbf	UJS
+8011059	Auerbach (Vogtl) Hp	DAUH
+8011060	Auerstedt	UAS
+8011064	Blumberg-Rehhahn	BAHH
+8011065	Bachfeld	UB
+8011066	Bad Berka	UBB
+8011067	Bad Berka Zeughausplatz	UBBZ
+8011068	Bad Brambach	DBM
+8011071	Bad Dürrenberg	LDBG
+8011072	Bad Elster	DBEL
+8011074	Bad Köstritz	UBKZ
+8011077	Bad Lausick	LBLS
+8011078	Bad Liebenwerda	BBLW
+8011079	Bad Saarow	BBSP
+8011085	Bad Sulza	UBS
+8011086	Bad Sulza Nord	UBSN
+8011088	Bad Wilsnack	WWIL
+8011091	Bärenhecke-Johnsbach	DBJ
+8011093	Bärenklau	BBKL
+8011094	Bärenstein (Kr Annaberg)	DBS
+8011095	Bärenstein (b Glashütte/Sachs)	DBAG
+8011097	Bagenz	BBG
+8011098	Bahnsdorf	BBO
+8011100	Baitz	BBAI
+8011102,8089015	Berlin Gesundbrunnen	BGB,BGS
+8011103	Balgstädt	UBGS
+8011106	Ballstädt (Kr Gotha)	UBAS
+8011111	Barleben	LBAR
+8011112	Barleber See	LBAS
+8011113,8089073	Berlin Südkreuz	BPAF,BSKR,BSKV
+8011115	Barthmühle	DBAM
+8011116	Baruth (Mark)	BBA
+8011118,8089032	Berlin Potsdamer Platz	BPOF,BPOP
+8011121	Bechstedt-Trippstein	UBET
+8011125	Beetz-Sommerfeld	WBES,WBESD
+8011131	Beilrode	LBEI
+8011132	Belgershain	LBGH
+8011133	Belleben	LBLL
+8011138	Bennungen	UBEN
+8011139	Benshausen	UBH
+8011140	Bentwisch	WBE
+8011144	Berga (Elster)	UBGE
+8011149	Bergsdorf	WBER
+8011150	Bergwitz	LBWZ
+8011154	Berkenbrück	BBKR
+8011155,8089001	Berlin Alexanderplatz	BALE,BALX
+8011160,8089021,8098160	Berlin Hauptbahnhof	BHBF,BHBT,BL,BLS
+8011162,8089028	Berlin Ostkreuz	BOK,BOKN,BOKO,BOKR,BOKS
+8011167,8089100	Berlin Jungfernheide	BJUF,BJUN
+8011169	Bernburg-Strenzfeld	LBGS
+8011170	Bernburg-Waldau	LBGW,LBWD
+8011172	Bernterode	UBE
+8011173	Bestensee	BBST
+8011177	Beuna (Geiseltal)	LBEN
+8011178	Beuren	UBEU
+8011179	Beutersitz	BBE
+8011181	Beyendorf	LBYD
+8011183	Bibra	UBA
+8011184	Biendorf	LBF
+8011185	Bienenmühle	DBIE
+8011187	Biesenrode	LBSR
+8011188	Biesenthal	WBT
+8011190	Bindfelde	LBIF
+8011191	Ostseebad Binz	WBI
+8011199	Bischheim-Gersdorf	DBH
+8011201,8089201	Flughafen BER	BFBB,BFBI
+8011205	Blankensee (Meckl)	WBLS
+8011206	Blankenstein (Saale)	UBN
+8011208	Blechhammer (Thür)	UBHA
+8011210	Blönsdorf	LBD
+8011211	Blumberg (b Berlin)	BBLU
+8011212	Blumenau	DBLU
+8011213	Blumenhagen	WBLK
+8011215	Bobitz	WBO
+8011219	Bodenrode	UBOD
+8011222	Böhlen Werke	LBWE
+8011226	Börnecke (Harz)	LBOK
+8011228	Bösdorf (Sachs-Anh)	LBOE
+8011230	Boizenburg (Elbe)	WBZ
+8011238	Borkheide	BBK
+8011242	Borna (b Leipzig)	LBL
+8011248	Brahlstorf	WBRH
+8011250	Brand Tropical Islands	BBRA
+8011252	Brandenburg-Altstadt	LBA
+8011255	Braunsbedra	LBS
+8011256	Braunsbedra Pfännerhall	LBSO
+8011257	Braunsdorf-Lichtenwalde	DBDL
+8011258	Breddin	WBDN
+8011260	Brehna	LBN
+8011263	Breitenbrunn (Erzgeb)	DBRE
+8011264	Breitendorf	DBTD
+8011265	Breitungen (Werra)	UBRT
+8011267	Breternitz	UBZ
+8011269	Briesen (Mark)	BBSN
+8011270	Broderstorf	WBTF
+8011271	Brück (Mark)	BBRK
+8011277	Brunau-Packebusch	LBRP
+8011281	Buchenhorst	WBUH
+8011282	Buchholz (Zauche)	BBUZ
+8011284	Buckow (b Beeskow)	BBUW
+8011290	Bülzig	LBZG
+8011293	Burg Stargard (Meckl)	WBSG
+8011294	Burg (b Magdeburg)	LBU
+8011296	Burgkemnitz	LBGK
+8011297	Burgstädt	DBU
+8011298	Burkhardswalde-Maxen	DBWD
+8011299	Burkhardtsdorf	DBUF
+8011302	Buschow	LBOW
+8011303	Burkhardtsdorf Mitte	DBUM
+8011304	Buttstädt	UBU
+8011305	Cainsdorf	DCDF
+8011306,8089066	Berlin Friedrichstraße	BFRI,BFST,BFSTT
+8011307	Cammin (Meckl)	WCA
+8011308	Caputh-Geltow	BCAP
+8011311	Casekow	WCW
+8011312	Crossen Ort	UKSO
+8011314	Chorin	WCOK
+8011315	Clausnitz	DCL
+8011318	Cottbus-Sandow	BCKWS,BCSO,BSDO
+8011319	Coschen	BCO
+8011320	Cossebaude	DCB
+8011322	Coswig (Anh)	LCW
+8011323	Calbe (Saale) Stadt	LCBS
+8011325	Crimmitschau	DCU
+8011326	Crivitz	WCZ
+8011332	Cursdorf	UCF
+8011334	Dabendorf	BDAB
+8011335	Dachrieden	UDA
+8011336	Dachwig	UDW
+8011339	Dahlen (Sachs)	LDA
+8011340	Dahlewitz	BDT
+8011343,8089072	Berlin-Mahlsdorf	BMDF,BMHL
+8011344	Dannenwalde (Gransee)	WDWE
+8011346	Darlingerode	LDAR
+8011354	Demitz-Thumitz	DDT
+8011355	Demker	LDK
+8011356	Demmin	WDM
+8011361	Dessau Süd	LDS
+8011363	Dessau-Alten	LDAL
+8011364	Dessau-Mosigkau	LDMO
+8011371	Deutzen	LDTZ
+8011376	Dieskau	LDI
+8011378	Dietzhausen	UDN
+8011383	Ditfurt	LDT
+8011385	Dittersbach	DDIF
+8011386	Dittersdorf	DDF
+8011387	Doberschütz	LDOB
+8011388	Dodendorf	LDF
+8011390	Döberitz	LDO
+8011397	Dörrberg	UDOE
+8011398	Dohna (Sachs)	DDO
+8011399	Dresden Flughafen	DKTF
+8011402	Domnitz (SaalKr)	LDN
+8011403	Domsühl	WDS
+8011405	Dorfchemnitz (b Zwönitz)	DDCH
+8011406	Dornburg (Saale)	UDG
+8011408	Dossow (Prign)	WDOW
+8011409	Drahnsdorf	BDF
+8011414	Drebkau	BDR
+8011415	Dreileben-Drackenstedt	LDD
+8011416	Dresden Bischofsplatz	DBPL
+8011417	Dresden Grenzstraße	DGRS
+8011418	Dresden Industriegelände	DIG
+8011419	Dresden-Cotta	DCT
+8011420	Dresden-Dobritz	DD
+8011421	Dresden-Kemnitz	DKE
+8011422	Dresden-Niedersedlitz	DNSH
+8011423	Dresden-Pieschen	DPS,DPSA
+8011424	Dresden-Reick	DRK
+8011425	Dresden-Stetzsch	DSTT
+8011426	Dresden-Strehlen	DSTH
+8011427	Dresden-Trachau	DTR
+8011428	Dresden-Zschachwitz	DZSW
+8011430	Potsdam Medienstadt Babelsberg	BDW
+8011431	Dresden Freiberger Straße	DFS,DHFR
+8011433	Drohndorf-Mehringen	LDM
+8011438	Ducherow	WDU
+8011442	Dütschow	WDT
+8011446	Ebersbrunn	DEBR
+8011449	Eckardtsleben	UEK
+8011450	Eckartsberga (Thür)	UEC
+8011451	Edle Krone	DKR
+8011453	Effelder (Thür)	UEFT
+8011455	Eggersdorf	LEGD
+8011456	Eggesin	WEGS
+8011460	Eichstedt (Altm)	LEST
+8011462	Eickendorf	LEF
+8011464	Einsiedel Gymnasium	DEDH
+8011466	Einsiedel	DED
+8011468	Eisenach West	UEIW
+8011471	Eisenhüttenstadt	BEHS
+8011472	Eisfeld	UED
+8011476	Elgersburg	UELG
+8011477	Ellefeld	DLD
+8011480	Ellrich	UER
+8011481	Elmenhorst	WELM
+8011482	Elsholz	BEZ
+8011484	Elsnigk (Anh)	LEK
+8011486	Elster (Elbe)	LELT
+8011487	Elsterberg	UELB
+8011488	Elsterberg Kunstseidenwerk	UELK
+8011489	Elxleben	UEX
+8011491	Leipzig-Engelsdorf	LE,LE H
+8011495	Leipzig Werkstättenstraße	LEW
+8011496	Erdeborn	LER
+8011497	Erdmannsdorf-Augustusburg	DEA
+8011500	Erfurt Ost	UEO
+8011502	Erfurt-Bischleben	UEBI
+8011503	Erfurt-Gispersleben	UEGI
+8011505	Erla	DERA
+8011506	Erlabrunn (Erzgeb)	DERB
+8011507	Erlau (Sachs)	DER
+8011512	Ernstthal am Rennsteig	UERN
+8011519	Ettenhausen	UEH
+8011520	Etzleben	UET
+8011523	Rostock Evershagen	WEV
+8011524	Fährbrücke	DFBE
+8011528	Falkenau (Sachs)	DFU
+8011529	Falkenau (Sachs) Süd	DFUS
+8011531	Falkenberg (Mark)	WFBG
+8011533,8079310	Fangschleuse	BFS,BFTS
+8011536	Ferdinandshof	WFDF
+8011537	Fermerswalde	LFMW
+8011540	Finkenheerd	BFIH
+8011541	Finkenkrug	BFIN
+8011542	Finsterwalde (Niederlausitz)	BFW
+8011544	Flechtingen	LFG
+8011545	Fleetmark	LFL
+8011548	Floßmühle	DFM
+8011549	Förderstedt	LFD
+8011550	Fohrde	LFDE
+8011553	Frankenberg (Sachs)	DFK
+8011554	Frankenberg (Sachs) Süd	DFKS
+8011556	Frankenstein (Sachs)	DFRS
+8011557	Frankfurt (Oder)-Neuberesinchen	BFPN
+8011559	Frankfurt (Oder)-Rosengarten	BFRS
+8011560	Frankleben	LFA
+8011563	Frauenhain	BFR
+8011564	Freckleben	LFK
+8011567	Freienorla	UFO
+8011569	Freital-Deuben	DFD
+8011570	Freital-Hainsberg West	DHGW
+8011571	Frenz	LFZ
+8011572	Fretzdorf	WFD
+8011573	Freyburg (Unstrut)	UFB,UFB B
+8011574	Friedersdorf (b Königs Wusterhausen)	BFDF
+8011578	Friedrichroda	UFR
+8011582	Friedrichsruhe (Meckl)	WFRR
+8011585	Friesack (Mark)	WFRK
+8011586	Friesdorf	LFI
+8011587	Friesdorf Ost	LFIO
+8011588	Frohburg	LFB
+8011591	Fürstenwalde (Spree) Süd	BFUS
+8011592	Gadebusch	WGA
+8011594	Gangloffsömmern	UGSM
+8011596	Gardelegen	LGA
+8011598	Markkleeberg-Gaschwitz	LGW
+8011599	Gatersleben	LGAL
+8011602	Gebra (Hainleite)	UGBH
+8011603	Gehlberg	UGB
+8011605	Bernburg-Roschwitz	LBGR
+8011609	Geising	DGEI
+8011611	Gelbensande	WGE
+8011619	Gera-Langenberg	UGLB
+8011623	Gera-Zwötzen	UGZ
+8011624	Geraberg	UGBG
+8011626	Gerichshain	LGE
+8011628	Gersdorf (b Görlitz)	DGD
+8011629	Gerstungen	UGT
+8011630	Gerwisch	LGWS
+8011632	Giersleben	LGI
+8011636	Glashütte (Sachs)	DGHU
+8011637	Glaubitz (b Riesa)	DGLA
+8011641	Glöwen	WGF
+8011643	Glückauf	UGL
+8011646	Gnevkow	WGNV
+8011654	Görden	LGOR
+8011656	Görlitz-Weinhübel	DGWH
+8011657	Görsbach	UGSB
+8011662	Götz	LGOE
+8011665	Goldbeck (Kr Osterburg)	LGM
+8011667	Gollmitz (Niederlausitz)	BGM
+8011668	Golßen (Niederlausitz)	BGO
+8011671	Golzow (b Eberswalde)	WGOL
+8011672	Golzow (Oderbruch)	BGZ
+8011673	Gommern	LGO
+8011674	Gorgast	BGOR
+8011676	Goßdorf-Kohlmühle	DKH
+8011678	Gotha Ost	UGOS
+8011681	Grabow (Meckl)	WGRB
+8011683	Gräfenhainichen	LG
+8011685	Gräfenstuhl-Klippmühle	LGRK
+8011687	Gräfentonna	UGTA
+8011689	Grambow	WGR
+8011691	Gransee	WGRA
+8011694	Greifswald Süd	WGWS
+8011695,8080530	Potsdam Griebnitzsee	BGBS,BGRI
+8011697	Greiz-Dölau	UGRD
+8011699	Greppin	LGPN
+8011700	Greußen	UGN
+8011702	Grieben (Meckl)	WGBN
+8011703	Griebo	LGB
+8011705	Grimma ob Bf	LGRI
+8011707	Grimmen	WGI
+8011709	Grobau	DGO
+8011711	Gröbers	LGOH,LGOS
+8011712	Gröditz (b Riesa)	DGT
+8011714	Groß Ammensleben	LGRL
+8011718	Groß Brütz	WGB
+8011723	Groß Kiesow	WGKW
+8011725	Groß Kreutz	LGZ
+8011726	Groß Laasch	WGLS
+8011729	Groß Lüsewitz	WGLI
+8011730	Groß Pankow	WGP
+8011735	Groß Schwaß	WGS
+8011740	Großbeeren	BGSB,BGSBS
+8011745	Großdeuben	LGD
+8011746	Großengottern	UGG
+8011749	Großenhain Cottb Bf	DGC
+8011750	Großfurra	UGFA
+8011751	Großharthau	DGRT
+8011752	Großkugel	LGKL
+8011753	Großlehna	LGL
+8011754	Großneuhausen	UGNH
+8011755	Großpösna	LGP
+8011756	Großräschen	BGR
+8011758	Großröhrsdorf	DGRF
+8011759	Großrudestedt	UGRU
+8011761	Großschönau (Sachs)	DGAU
+8011762	Großschwabhausen	UGC
+8011763	Großsteinberg	LGS
+8011766	Großwudicke	LGWU
+8011770	Grüna (Sachs)	DGN
+8011771	Leipzig Grünauer Allee	LGRA
+8011773	Grünbach (Vogtl)	DGBA
+8011776	Grüneberg	WGRG
+8011777	Grünhainichen-Borstendorf	DGRB
+8011778	Stralsund-Grünhufe	WSRB
+8011779	Grünstädtel	DGS
+8011788	Seelow-Gusow	BGSW
+8011790	Gutenfürst	DGF
+8011791	Guthmannshausen	UGU
+8011792	Haarhausen	UHSN
+8011794	Hadmersleben	LHD
+8011795	Hähnichen	BHAH
+8011796	Hämerten	LHMT
+8011797	Hagebök	WHK
+8011799	Hagenwerder	DHW
+8011801	Hainewalde	DHND
+8011802	Hainichen	DHA
+8011805	Halbe	BHB
+8011808	Halberstadt Oststraße	LHBO
+8011809	Halberstadt-Spiegelsberge	LHBS
+8011813	Halle-Nietleben	LHNI
+8011814	Halle-Trotha	LHT,LHTS
+8011815	Hammelspring	WHAM
+8011818	Hangelsberg	BHGB
+8011820	Harra	UH
+8011822	Harras (Thür)	UHRS
+8011823	Hartenstein	DHST
+8011825	Hartmannmühle	DHMU
+8011834	Hausen	UHAU
+8011838	Hedersleben-Wedderstedt	LHEW
+8011843	Heidenau Süd	DHDS
+8011844	Heidenau-Großsedlitz	DHDG
+8011848	Heiligengrabe	WHEG
+8011849	Heilbad Heiligenstadt	UHT
+8011852	Heldrungen	UHD
+8011853	Helenesee	BHEL
+8011855	Helmsdorf (b Pirna)	DHLF
+8011856	Hennersdorf (Sachs)	DHRF
+8011860	Heringen (Helme)	UHRH
+8011861	Hermsdorf (b Dresden)	DHS
+8011862	Hermsdorf-Klosterlausnitz	UHK
+8011863	Herrensee	BHE
+8011864	Herrnburg	WHB
+8011867	Herzberg (Elster)	LHZW
+8011869	Hetschburg	UHET
+8011870	Hetzdorf (Flöhatal)	DHZF
+8011871	Hildburghausen	UHN
+8011878	Hirschfelde	DHE
+8011891	Hohenebra Ort	UHOO
+8011892	Hohenfichte	DHOF
+8011894	Hohenleipisch	BHL
+8011895	Hohenleuben	UHOL
+8011900	Hohenroda	LHRA
+8011901,8089117	Berlin-Hohenschönhausen	BHH,BHSH
+8011904	Hohenstein-Ernstthal	DHO
+8011905	Hohenthurm	LHM
+8011908	Holdorf (Meckl)	WHOL
+8011909	Holzdorf (Elster)	LHZ
+8011910	Holzdorf (b Weimar)	UHF
+8011912	Holzhau	DHU
+8011913	Leipzig-Holzhausen	LHSN
+8011914	Hopfgarten (Sachs)	LHGT
+8011915	Hopfgarten (Kr Weimar)	UHP
+8011922	Hoyerswerda-Neustadt	BHWN
+8011923	Hubertushöhe	BHUB
+8011924	Huckstorf	WHU
+8011925	Hüttengrund	UHUE
+8011928	Hundsgrün	DHUN
+8011929	Ilberstedt	LIB
+8011932	Ilmenau-Roda	UIR
+8011933	Ilsenburg	LIG
+8011934	Immelborn	UIM
+8011935	Ilmenau-Pörlitzer Höhe	UIP
+8011937	Irfersgrün	DIR
+8011940	Jacobsdorf (Mark)	BJF
+8011944	Jänschwalde	BJW
+8011945	Jänschwalde Ost	BJWO
+8011946	Jävenitz	LJV
+8011951	Jasnitz	WJAS
+8011952	Jeber-Bergfrieden	LJEB
+8011953	Jeeser	WJER
+8011956	Jena Paradies	UJP
+8011957	Jena West	UJW
+8011958	Jena-Zwätzen	UJZ
+8011959	Jesewitz (b Leipzig)	LJES
+8011960	Jessen (Elster)	LJN
+8011961	Jeßnitz (Anh)	LJZ
+8011962	Joachimsthal	WJT
+8011963	Jocketa	DJA
+8011966	Jößnitz	DJZ
+8011967	Johanngeorgenstadt	DJ
+8011968	Altes Lager	BJA,BJAB
+8011970	Chemnitz Kinderwaldstätte	DCKI
+8011971	Chemnitz Mitte	DCM
+8011974	Chemnitz-Borna Hp	DCBH
+8011975	Chemnitz-Erfenschlag Mitte	DCE
+8011978	Chemnitz-Reichenhain	DCRE
+8011979	Chemnitz-Schönau	DCC
+8011980	Chemnitz-Siegmar	DCSI
+8011981	Kablow	BKAB
+8011983	Kämmereiforst	LKF
+8011985	Kahla (Thür)	UKA
+8011988	Kamenz (Sachs)	DKA
+8011993	Karsdorf	UKF,UKF B
+8011994	Karstädt	WKT
+8011995	Kalsow	WKAR
+8011999	Katzhütte	UKH
+8012000	Kaulsdorf (Saale)	UKL
+8012002	Kavelstorf	WKV
+8012004	Kemtau	DKAU
+8012006	Kerkwitz	BKE
+8012007	Kiebitzhöhe	UKIE
+8012011	Kirchmöser	LKIM
+8012012	Kirchscheidungen	UKI
+8012014	Kläden (Kr Stendal)	LKD,LKD H
+8012016	Klasdorf Glashütte	BKDF
+8012021	Klein Bünzow	WKB
+8012033	Kleinfurra	UKFA
+8012034	Kleinjena	UKJ
+8012036	Kleinröhrsdorf	DKRD
+8012037	Kleinschirma	DKMA
+8012040	Klieken	LKK
+8012043	Klinge	BKG
+8012044	Klingenberg-Colmnitz	DKC
+8012045	Klingenthal	DKN
+8012046	Klitschmar	LKLM
+8012047	Klitten	BKL
+8012053	Klosterbuch	DKLB
+8012061	Kodersdorf	BKOD
+8012064	Kölleda	UKOE
+8012066	Königsborn	LKB
+8012067	Königsbrück	DKB
+8012072	Königstein (Sächs Schweiz)	DKO,DKOH
+8012075	Könitz (Thür)	UKZ
+8012079	Köttewitz	DKTW
+8012080	Kötzschau	LKTU
+8012083	Kolkwitz	BKOW
+8012084	Kolkwitz Süd	BKOS
+8012088	Kraftsdorf	UKR
+8012089	Kraftwerk Finkenheerd	BFIK
+8012092	Kranichfeld	UKD
+8012093	Kratzeburg	WKG
+8012096	Kremmen	BKRM,BKRMM
+8012097	Krensitz	LKNZ
+8012105	Krippen	DKRP
+8012107	Krölpa-Ranis	UKPR
+8012108	Kröpelin	WKR
+8012109	Kronskamp	WKRP
+8012113	Krumhermsdorf	DKRU
+8012114	Krumpa	LKRP
+8012115	Kubschütz	DKU
+8012117	Kühren	LKUH
+8012127	Kummerow (b Stralsund)	WKUM
+8012129	Kummersdorf (b Storkow)	BKUM
+8012138	Kurort Rathen (Kr Pirna)	DRAT
+8012141	Kyhna	LKYA
+8012143	Laage (Meckl)	WLA
+8012145	Lampertswalde	BLW
+8012146	Lancken	WLAK
+8012147	Landsberg (b Halle/Saale)	LLBG
+8012148	Landsberg (b Halle/Saale) Süd	LLAS
+8012150	Langebrück (Sachs)	DLAB
+8012155	Langendorf	ULF
+8012156	Langeneichstädt	LLGS
+8012159	Langenorla Ost	ULAO
+8012160	Langenorla West	ULAW
+8012161	Langenstein	LLAG
+8012162	Langenweddingen	LLWD
+8012163	Langenwolmsdorf	DLW
+8012164	Langenwolmsdorf Mitte	DLWM
+8012167	Laucha (Unstrut)	ULCH
+8012169	Lauchhammer	BLH
+8012170	Lauenstein (Sachs)	DLST
+8012171	Lauscha (Thür)	ULA
+8012174	Laußnitz	DLZ
+8012175	Lauta (Niederlausitz)	BLA
+8012176	Lauter (Sachs)	DLR
+8012178	Lauterbach-Steinbach	LLSB
+8012180	Legefeld	ULE
+8012181	Leipzig Olbrichtstraße	LSEL
+8012183	Flughafen Leipzig/Halle	LFLU
+8012184	Leipzig Bayerischer Bahnhof	LLB
+8012186	Leipzig Markt	LLMK
+8012187	Leipzig MDR	LMDR
+8012188	Leipzig-Gohlis	LLG
+8012190	Leipzig-Heiterblick	LLH
+8012192	Leipzig-Knauthain	LLK
+8012193	Leipzig-Möckern	LLMH
+8012194	Leipzig-Stötteritz	LLST
+8012195	Leipzig-Thekla	LLT
+8012196	Leipzig Nord	LLN
+8012197	Leipzig-Wahren	LLW
+8012198	Leisnig	DLS
+8012199	Leißling	ULL
+8012200	Leipzig Essener Straße	LLES
+8012201	Lengefeld-Rauenstein	DRAU
+8012202	Leipzig Wilhelm-Leuschner-Platz	LLWP
+8012203	Lengenfeld (Vogtl)	DLFD
+8012204	Leipzig Slevogtstraße	LSVS
+8012205	Letschin	BLTS
+8012207	Leubingen	ULBN
+8012208	Leubsdorf (Sachs)	DLEU
+8012212	Leuna Werke Süd	LLWS
+8012213	Leutenberg	ULEU
+8012215	Leuthen (b Cottbus)	BLE
+8012220	Lichtenberg (Erzgeb)	DLIG
+8012221	Rostock Lichtenhagen	WLH
+8012222	Lichtenhain a d Bergbahn	ULIH
+8012224	Lichtentanne (Sachs)	DLI
+8012225	Lichtentanne (Thür)	ULIT
+8012226	Liebenthal (Prign)	WLBT
+8012228	Leipzig-Liebertwolkwitz	LLWZ
+8012231	Limbach (Vogtl)	DLIM
+8012232	Limmritz (Sachs)	DLM
+8012233	Linda (Elster)	LLI
+8012236	Leipzig-Lindenau	LLIN
+8012237	Lindenberg (Mark)	BLNG
+8012241	Lobstädt	LLO
+8012245	Lößnitz ob Bf	DLN
+8012246	Lößnitz unt Bf	DLNU
+8012249	Lohmen	DLO
+8012250	Lohsa	BLOH
+8012252	Loitsch-Hohenleuben	ULHO
+8012253	Ludwigsfelde-Struveshof	BSTH
+8012257	Lubolz	BLU
+8012259	Luckenau	LLUC
+8012260	Luckenwalde	BLD
+8012262	Lüblow (Meckl)	WLOW
+8012263	Lübs (b Magdeburg)	LLBS
+8012264	Lübstorf	WLST
+8012268	Lüdersdorf (Meckl)	WLF
+8012269	Lüssow (Meckl)	WLW
+8012271	Rostock Lütten Klein	WLKL
+8012273	Leipzig Mockauer Straße	LLMS
+8012274	Lützow	WLTW
+8012279	Lutherstadt Eisleben	LEL
+8012280	Lutherstadt Wittenberg Altstadt	LWET
+8012282	Lutherstadt Wittenberg-Piesteritz	LWP
+8012284	Machern (Sachs)	LMAC
+8012285	Leipzig-Lützschena	LLA
+8012287	Magdeburg Südost	LMSO
+8012289	Magdeburg-Eichenweiler	LMGE
+8012291	Magdeburg-Salbke	LMSA
+8012292	Magdeburg-Sudenburg	LMS
+8012295	Mahlwinkel	LMW
+8012300	Mansfeld (Südharz)	LMAS
+8012301	Marienberg (Sachs)	DMG
+8012302	Marienborn	LMBN
+8012304	Markkleeberg Nord	LMAN
+8012305	Marke	LMAR
+8012306	Markersbach (Erzgeb)	DMAR
+8012308	Markkleeberg	LMA
+8012309	Markkleeberg Mitte	LMAM
+8012311	Markranstädt	LMKS
+8012312	Marksuhl	UML
+8012314	Marlishausen	UMAH
+8012315	Marquardt	BMQU
+8012316	Martensdorf	WMTF
+8012317	Martinroda	UMT
+8012318	Meißen Altstadt	DMEA
+8012320	Mechterstädt	UME
+8012321	Dorf Mecklenburg	WMK
+8012322	Medewitz (Mark)	BMZ
+8012323	Meerane	DMA
+8012324	Meinersdorf (Erzgeb)	DMS
+8012326	Meißen	DME
+8012327	Meißen Triebischtal	DMT
+8012328	Meitzendorf	LME
+8012329	Melchow	WMCH
+8012330	Mellenbach-Glasbach	UMEL
+8012332	Mellingen (Thür)	UMEN
+8012333	Mengersgereuth-Hämmern	UMGH
+8012334	Mengersgereuth-Hämmern Ost	UMHO
+8012339	Merseburg Bergmannsring	LMGB
+8012341	Cottbus-Merzdorf	BMZD,BMZDN,BMZF
+8012343	Leipzig Völkerschlachtdenkmal	LLVD
+8012344	Leipzig Miltitzer Allee	LMIA
+8012346	Meuselbach-Schwarzmühle	UMEU
+8012351	Mieste	LMST
+8012352	Miesterhorst	LMT
+8012354	Miltern	LMI
+8012355	Leipzig Miltitz	LMIZ
+8012358	Miltzow	WMI
+8012362	Mistorf	WMIS
+8012367	Mittelschmalkalden	UMSK
+8012369	Mittweida	DMW
+8012370	Mixdorf	BMX
+8012371	Mockrehna	LMRN
+8012373	Mögelin	LMGI
+8012375	Leipzig-Mölkau	LMLK
+8012376	Mölln (Meckl)	WMOE
+8012377	Mönchhagen	WMN
+8012378	Möringen (Altm)	LMGN
+8012381	Möser	LMOS
+8012384	Moidentin	WMOI
+8012388	Mosel	DML
+8012390	Mücheln (Geiseltal)	LMCH
+8012391	Mücka	BMC
+8012392	Mücheln (Geiseltal) - Stadt	LMCZ
+8012393	Mühlanger	LMUA
+8012394	Mühlbach (b Pirna)	DMHL
+8012400	Müllrose	BMR
+8012401	München (Bad Berka)	UMU
+8012407	Mulda (Sachs)	DMUL
+8012408	Muldenhütten	DMH
+8012409	Muldenstein	LMD
+8012410	Nachterstedt-Hoym	LNHM
+8012412	Nassau (Erzgeb)	DNA
+8012413	Nassenheide	WNAS
+8012414	Nauendorf (Saalkr)	LNAU
+8012416	Naunhof	LNH
+8012417	Nebra	UNE
+8012418	Nechlin	WNL
+8012421	Neetzka	WNA
+8012423	Neinstedt	LNI
+8012424	Nemsdorf-Göhrendorf	LNDG
+8012425	Nennhausen	LNS
+8012426	Nennigmühle	DNGM
+8012428	Netzeband	WNED
+8012429	Roßbach	UNRO
+8012430	Netzschkau	DNZU
+8012436	Neu Wokern	WNWO
+8012438	Neubukow	WNB
+8012440	Artern	UAT
+8012443	Neue Schenke	UNS
+8012445	Teichland	BT
+8012452	Neuhaus-Igelshieb	UNHI
+8012454	Neugersdorf	DNF
+8012456	Neuhausen (b Cottbus)	BNH
+8012457	Neuhausen (Erzgeb)	DNH
+8012458	Neuhof (b Zossen)	BNE
+8012460	Neukirch (Lausitz) Ost	DNKO
+8012463	Neukirchen-Wyhra	LNWY
+8012465	Neumühle (Elster)	UNME
+8012467	Neundorf (Anh)	LN
+8012468	Neunhofen	UNH
+8012469	Neupetershain	BNP
+8012470	Neusalza-Spremberg	DNP
+8012471	Neusörnewitz	DNZ
+8012472	Neustadt (Orla)	UNU
+8012474	Neustadt-Glewe	WNG
+8012475	Neutrebbin	BNTB
+8012478	Leipzig Messe	LNW,LNW H
+8012479	Neuzelle	BNZ
+8012482	Niederau	DNDR
+8012483	Niederbobritzsch	DNBO
+8012485	Niederfinow	WNW
+8012487	Niedergörsdorf	LNF
+8012489	Niederlehme	BNDL
+8012490	Niederndodeleben	LNR
+8012491	Niederoderwitz	DNOW
+8012492	Gernrode-Niederorschel	UNDO
+8012493	Niederpöllnitz	UNP
+8012494	Niedersachswerfen	UNIW
+8012497	Niederschlottwitz	DNDS
+8012498	Niederschmalkalden	UNSK
+8012499	Niederzwönitz	DNZW
+8012500	Niederspier	UNI
+8012502	Niedertrebra	UNTA
+8012503	Niederwartha	DNI
+8012504	Niederwillingen	UNWL
+8012506	Niemberg	LNM
+8012507	Nienburg (Saale)	LNB
+8012509	Nöbdenitz	DNB
+8012511	Nohra (Weimar)	UNOH
+8012512	Nohra (Wipper)	UNA
+8012516	Nordhausen-Salza	UNSA
+8012523	Nünchritz	DNUN

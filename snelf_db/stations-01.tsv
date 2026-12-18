@@ -1,0 +1,1000 @@
+8000001	Aachen Hbf	KA
+8000002	Aalen Hbf	TA
+8000004	Altenbeken	HA
+8000007	Alzey	FALZ
+8000009	Ansbach	NAN
+8000010	Aschaffenburg Hbf	NAH
+8000011	Ascheberg (Holst)	AAG
+8000012	Au (Sieg)	KAU
+8000013	Augsburg Hbf	MA
+8000014	Aulendorf	TAU
+8000015	Babenhausen (Hess)	FBA
+8000016	Backnang	TB
+8000017	Bad Friedrichshall Hbf	TBF
+8000019	Bad Harzburg	HBHA
+8000020	Bad Hersfeld	FBHF
+8000021	Bad Kreuznach	SBKN
+8000022	Bad Nenndorf	HNDF
+8000023	Bad Oldesloe	AO
+8000025	Bamberg	NBA
+8000027	Schwandorf	NSCH
+8000028	Bayreuth Hbf	NBY
+8000029	Bebra	FB
+8000030	Bedburg (Erft)	KBE
+8000031	Bensheim	FBH
+8000032	Schweinfurt Hbf	NS
+8000033	Schwelm	KSWE
+8000034	Betzdorf (Sieg)	EBZ
+8000036	Bielefeld Hbf	EBIL,EBILP
+8000037	Schwerte (Ruhr)	ESRT
+8000038	Bietigheim-Bissingen	TBM
+8000039	Bingen (Rhein) Hbf	FBGK
+8000040	Bocholt	EBCH
+8000041	Bochum Hbf	EBO
+8000042	Seckach	RSE
+8000043	Seesen	HSSN
+8000044	Bonn Hbf	KB
+8000045	Boppard Hbf	KBOP
+8000046	Siegen Hbf	ESIE
+8000047	Bottrop Hbf	EBTH,EBTHP
+8000048	Bielefeld-Brackwede	EBWE
+8000049	Braunschweig Hbf	HBS
+8000050	Bremen Hbf	HB
+8000051	Bremerhaven Hbf	HBH
+8000053	Bretten	RBT
+8000054	Brilon Wald	EBRW
+8000055	Bruchsal	RBR
+8000056	Buchholz (Nordheide)	ABLZ
+8000057	Buchloe	MBU
+8000058	Büchen	ABCH
+8000059	Bünde (Westf)	HBDE
+8000060	Siershahn	KSIH
+8000061	Burg-und Nieder Gemünden	FBNG
+8000062	Steinfurt-Burgsteinfurt	EBFT
+8000063	Calw	TCW
+8000064	Celle Pbf	HC
+8000065	Cölbe	FCOE
+8000066	Coesfeld (Westf)	ECMF
+8000067	Crailsheim	TC
+8000068	Darmstadt Hbf	FD
+8000069	Sigmaringen	TSIG
+8000070	Delmenhorst	HD
+8000071	Derneburg (Han)	HDBG
+8000072	Simbach (Inn)	MSBI
+8000073	Singen (Hohentwiel)	RSI
+8000074	Dillenburg	FDIL
+8000075	Dillingen (Saar)	SDL
+8000076	Soest	ESOT
+8000077	Donaueschingen	RDO
+8000078	Donauwörth	MDT
+8000080	Dortmund Hbf	EDO
+8000081	Dortmund-Dorstfeld	EDDP,EDDPH,EDDPT
+8000082	Düsseldorf Flughafen	KDFF,KDFFH
+8000083	Dülmen	EDUL,EDULH
+8000084	Düren	KDN,KDN P
+8000085	Düsseldorf Hbf	KD
+8000086	Duisburg Hbf	EDG
+8000087	Solingen Hbf	KSO
+8000088	Soltau (Han)	HSO
+8000089	Stade	AST
+8000090	Eichenberg	HEBG
+8000091	Steinach (b Rothenburg o.d. Tauber)	NSTN
+8000092	Elmshorn	AEL
+8000093	Elze (Han)	HELZ
+8000094	Engers	KENR
+8000095	Straubing	NST
+8000096,8098096	Stuttgart Hbf	TS,TS B,TS T,TSB,TST
+8000098	Essen Hbf	EE
+8000099	Essen-Steele	EEST
+8000100	Euskirchen	KEU
+8000101	Eutingen im Gäu	TET
+8000102	Finnentrop	EFP
+8000103	Flensburg	AF
+8000104	Frankenberg (Eder)	FFRK
+8000105,8098105	Frankfurt (Main) Hbf	FF,FFT
+8000106	Frankfurt-Höchst	FHOE
+8000107	Freiburg (Breisgau) Hbf	RF
+8000108	Freilassing	MFL
+8000110	Freudenstadt Hbf	TFS
+8000111	Friedberg (Hess)	FFG
+8000112	Friedrichshafen Stadt	TF
+8000113	Fröndenberg	EFOE
+8000114	Fürth (Bay) Hbf	NF
+8000115	Fulda	FFU
+8000116	Traunstein	MTS
+8000117	Gelnhausen	FGEL
+8000118	Gelsenkirchen Hbf	EG
+8000119	Geltendorf	MGE
+8000120	Gemünden (Main)	NGM
+8000121	Gensingen-Horrweiler	FGHO
+8000122	Treuchtlingen	MTL
+8000123	Gerolstein	SGR
+8000124	Gießen	FG
+8000125	Gladbeck West	EGBW
+8000126	Riedstadt-Goddelau	FGE
+8000127	Göppingen	TGO
+8000128	Göttingen	HG
+8000129	Treysa	FTS
+8000130	Goslar	HGS
+8000131	Graben-Neudorf	RGN
+8000133	Grevenbroich	KGRB
+8000134	Trier Hbf	STR
+8000135	Troisdorf	KT
+8000136	Groß Gerau	FGER
+8000137	Grünstadt	RGR
+8000138	Haan-Gruiten	KGUA,KGUI
+8000139	Günzburg	MGZB
+8000140	Baunatal-Guntershausen	FGTH
+8000141	Tübingen Hbf	TT
+8000142	Hagen Hbf	EHG
+8000143	Weil am Rhein Gartenstadt	RWGA
+8000144	Türkheim (Bay)	MTHB
+8000145	Haltern am See	EHLT
+8000146	Weil am Rhein Pfädlistraße	RWPF
+8000147,8098147	Hamburg-Harburg	AHAR,AHRS
+8000148	Hameln	HHM
+8000149	Hamm (Westf) Hbf	EHM
+8000150	Hanau Hbf	FH,FH N,FH S
+8000152	Hannover Hbf	HH
+8000154	Türkismühle	STM
+8000155	Heide (Holst)	AHI
+8000156	Heidelberg Hbf	RH
+8000157	Heilbronn Hbf	TH
+8000158	Nidderau	FHWD,FHWR
+8000159	Helmstedt	HHLM
+8000160	Herbertingen	THT
+8000161	Herborn (Dillkr)	FHRB
+8000162	Herford	EHFD
+8000163	Tuttlingen	TTU
+8000164	Herne	EHER
+8000165	Hervest-Dorsten	EHDT
+8000166	Herzberg (Harz)	HHB
+8000167	Hesepe	HHES
+8000168	Uelzen	HU
+8000169	Hildesheim Hbf	HHI
+8000170	Ulm Hbf	TU,TU P
+8000171	Unna	EUN
+8000172	Höchst (Odenw)	FHT
+8000173	Wunsiedel-Holenbrunn	NHOB
+8000174	Viersen	KV
+8000175	Völklingen	SVL
+8000176	Homburg (Saar) Hbf	SHO
+8000177	Horb	THB
+8000178	Horrem	KHR
+8000180	Waiblingen	TWN
+8000181	Husum	AHM
+8000182	Immendingen	RIM
+8000183	Ingolstadt Hbf	MIH
+8000185	Gifhorn	HGI
+8000186	Iserlohn	EIL
+8000187	Biedenkopf-Wallau	FWA
+8000189	Kaiserslautern Hbf	SKL
+8000190	Kaldenkirchen	KKAK
+8000191	Karlsruhe Hbf	RK
+8000192	Herne-Wanne-Eickel Hbf	EWAN
+8000193	Kassel Hbf	FK
+8000194	Kaufbeuren	MKFB
+8000195	Kaufering	MKFG
+8000196	Warburg (Westf)	HWAR
+8000197	Kempten (Allgäu) Hbf	MKP
+8000198	Kettwig	EKG
+8000199	Kiel Hbf	AK
+8000201	Kirchenlaibach	NKL
+8000203	Kißlegg	TKG
+8000204	Weiden (Oberpf)	NWDO
+8000205	Kleve	KKLV
+8000206	Koblenz Hbf	KKO
+8000207	Köln Hbf	KK,KK F,KK S
+8000208	Köln-Ehrenfeld	KKER,KKERP
+8000209	Köln-Mülheim	KKM
+8000210	Korbach Hauptbahnhof	FKOB
+8000211	Krefeld Hbf	KKR
+8000212	Krefeld-Oppum	KKRO
+8000213	Kreiensen	HK
+8000214	Kreuztal	EKT
+8000215	Lage (Lippe)	ELAG
+8000216	Landau (Pfalz) Hbf	RLA
+8000217	Landshut (Bay) Hbf	MLA
+8000218	Weilburg	FWG
+8000220	Weilheim (Oberbay)	MWH
+8000221	Lauda	TL
+8000222	Lauterbach (Hess) Nord	FLAU
+8000225	Leer (Ostfriesl)	HLEE
+8000226	Lehrte	HLER,HLERA
+8000227	Iserlohn-Letmathe	ELE
+8000228	Lichtenfels	NLF
+8000229	Limburg (Lahn)	FL
+8000230	Lindau-Insel	MLI
+8000231	Wertheim	TWT
+8000233	Löhne (Westf)	HL
+8000234	Lollar	FLOL
+8000235	Ludwigsburg	TLU
+8000236	Ludwigshafen (Rhein) Hbf	RL,RL T
+8000237	Lübeck Hbf	AL
+8000238	Lüneburg	ALBG,ALBGW
+8000239	Lünen Hbf	ELUE
+8000240	Mainz Hbf	FMZ
+8000241	Mainz-Bischofsheim	FMB,FMB P
+8000242	Wesel	EWES
+8000243	Malsfeld	FMFH
+8000244	Mannheim Hbf	RM
+8000245	Westerburg	FWBG
+8000247	Marktredwitz	NMR
+8000248	Mayen Ost	KMYO
+8000249	Memmingen	MM
+8000250	Wiesbaden Hbf	FW
+8000251	Witten Hbf	EWIT
+8000252	Minden (Westf)	HM
+8000253	Mönchengladbach Hbf	KM
+8000254	Wörth (Rhein)	RWRT
+8000255	Wolfenbüttel	HWOH,HWOL
+8000256	Rohrbach (Ilm)	MRBI
+8000257	Worms Hbf	FWOR
+8000258	Mühldorf (Oberbay)	MMF
+8000259	Mülheim (Ruhr) Hbf	EMLR
+8000260	Würzburg Hbf	NWH
+8000261,8098261,8098262,8098263	München Hbf	MH,MH N,MH S,MHT
+8000262	München Ost	MOP,MOP F,MOP S
+8000263	Münster (Westf) Hbf	EMST,EMSTP
+8000264	Mosbach-Neckarelz	RNZ
+8000265	Neckargemünd	RNM
+8000266	Wuppertal Hbf	KW
+8000267	Neuenmarkt-Wirsberg	NNE
+8000268	Wunstorf	HWUN
+8000269	Neukirchen (b Sulzb)	NNS
+8000271	Neumünster	AN
+8000272	Neunkirchen (Saar) Hbf	SNK
+8000273	Muldenberg Floßplatz	DMBH
+8000274	Neuss Hbf	KN,KN O,KN W
+8000275	Neustadt (Weinstr) Hbf	RN
+8000276	Neuwied	KNE
+8000277	Nidda	FND
+8000278	Niederlahnstein	KNL
+8000279	Nienburg (Weser)	HNBG
+8000280	Nördlingen	MNL
+8000282	Nordstemmen	HNOS
+8000283	Northeim (Han)	HN
+8000284	Nürnberg Hbf	NN
+8000285	Rödermark-Ober Roden	FORD
+8000286	Oberhausen Hbf	EOB
+8000287	Oberkotzau	NOKP
+8000288	Wiesbaden-Biebrich	FWB
+8000290	Offenburg	RO
+8000291	Oldenburg (Oldb) Hbf	HOLD
+8000294	Osnabrück Hbf	HO,HO O,HO U
+8000295	Osterburken	TO
+8000297	Paderborn Hbf	EPD
+8000298	Passau Hbf	NPA
+8000299	Pforzheim Hbf	TPH
+8000301	Plattling	NPL
+8000302	Plochingen	TP
+8000304	Quakenbrück	HQ
+8000306	Rastatt	RRA
+8000307	Recklinghausen Hbf	ERE
+8000309	Regensburg Hbf	NRH
+8000310	Remagen	KRE
+8000311	Remscheid-Lennep	KRL
+8000312	Rendsburg	AR
+8000313	Renningen	TRX
+8000314	Reutlingen Hbf	TRE
+8000315	Rheda-Wiedenbrück	ERDW
+8000316	Rheine	HR
+8000317	Rheinhausen	KRH
+8000318	Rheydt Hbf	KRY,KRY P
+8000319	Rohrbach (Saar)	SRO
+8000320	Rosenheim	MRO
+8000321	Rotenburg (Wümme)	AROG
+8000322	Rottweil	TR
+8000323	Saarbrücken Hbf	SSH
+8000324	Boppard Süd	KBPS
+8000325	Salzgitter-Ringelheim	HSRI
+8000326	Schifferstadt	RSD
+8000328	Schnabelwaid	NSAW
+8000329	Schwäbisch Gmünd	TSG
+8000330	Schwäbisch Hall-Hessental	TSHT
+8000331	Andernach	KAND
+8000332	Frankenthal Hbf	RFT
+8000333	Hausach	RHA
+8000334	Jübek	AJ
+8000335	Leese-Stolzenau	HLST
+8000336	Leutkirch	TLK
+8000337	Marburg (Lahn)	FMBG
+8000338	Mindelheim	MMH
+8000339	Mühlacker	TM
+8000342	Weetzen	HWEZ
+8000343	Schöneck (Vogtl) Ferienpark	DSCF
+8000344	Wittingen	HWTT
+8000346	Borken (Westf)	EBK
+8000347	Glauburg-Stockheim	FSTM
+8000348,8098348,8098349	Stolberg (Rheinl) Hbf	KST,KST P
+8000349	Offenbach (Main) Hbf	FO
+8000350	Alsfeld (Oberhess)	FAFD
+8000351	Altenkirchen (Westerw)	KAK
+8000352	Bad Gandersheim	HBGM
+8000353	Balingen (Württ)	TBG
+8000354	Bassum	HBAS
+8000355	Bergheim (Erft)	KBEE
+8000356	Villingen-Schwenningen Eisstadion	RVLE
+8000357	Bierbach	SBI
+8000358	Bochum-Langendreer	EBLA,EBLAP,EBP
+8000359	Bodenheim	FBOD
+8000360	Bürstadt	FBUE
+8000362	Dieburg	FDI
+8000363	Dieringhausen	KDI
+8000364	Vienenburg	HVBG
+8000365	Dombühl	NDB
+8000366	Villingen (Schwarzw)	RVL
+8000367	Duisburg-Meiderich Süd	EDME
+8000368	Wabern (Bz Kassel)	FWAB
+8000369	Eberbach	REA
+8000371	Einöd (Saar)	SEI
+8000372	Enkenbach	SENK
+8000374	Freinsheim	RFHM
+8000375	Gau Algesheim	FGAL
+8000376	Germersheim	RGE
+8000377	Weinheim (Bergstr) Hbf	RWE
+8000378	Wemmetsweiler Rathaus	SWR,SWRR
+8000379	Wittlich Hbf	SWIH
+8000380	Goldshöfe	TGL
+8000382	Gronau (Westf)	EGRN
+8000383	Wetzlar	FWR
+8000384	Groß Umstadt-Wiebelsbach	FWH
+8000385	Gunzenhausen	NGUN
+8000386	Haiger	FHG
+8000387	Hergatz	MHGZ
+8000388	Hilden	KHI
+8000389	Hochdorf (b Horb)	THF
+8000390	Hochneukirch	KHOK
+8000391	Holzminden	HHZM
+8000392	Holzwickede	EHZW
+8000393	Villingen-Schwenningen Hammerstatt	RVLH
+8000400	Hungen	FHUG
+8000402	Karthaus	SKU
+8000404	Aachen West	KAW,KAW P
+8000406	Aachen-Rothe Erde	KARE,KAREP
+8000409	Kempen (Niederrhein)	KKEM
+8000410	Abensberg	MABG
+8000412	Achern	RAH
+8000413	Achim	HACH
+8000414	Achmer	HAMR
+8000416	Achterwehr	AACW
+8000418	Adelebsen	HADB
+8000419	Adelschlag	MAD
+8000420	Adelsdorf (Mittelfr)	NADM
+8000423	Adelsheim Nord	RADN
+8000424	Adelsheim Ost	TAD
+8000426	Adendorf	AADF
+8000427	Kirchen	EKIR
+8000431	Affaltrach	TAF
+8000433	Agatharied	MAGD
+8000434	Agathenburg	AABG
+8000435	Kirchhain (Bz Kassel)	FKIH
+8000436	Aha	RA
+8000437	Ahaus	EAHS
+8000440	Schnega	HSCG
+8000441	Ahlen (Westf)	EAHL,EAHLH
+8000442	Ahlhorn	HAHO
+8000443	Ahlten (Han)	HALT
+8000445	Soltendieck	HSDK
+8000446	Ahrensburg	AAHR
+8000448	Ahrweiler	KAH
+8000449	Ahrweiler Markt	KAHM
+8000451	Aich (Niederbay)	MAIC
+8000452	Aichach	MAI
+8000453	Freiburg Messe/Universität	RFMU
+8000454	Aichstetten	TAI
+8000456	Tuttlingen Nord	TTUN
+8000457	Ahnatal-Casselbreite	FATC
+8000459	Ainring	MAIN
+8000462	Münster-Albachten	EABT
+8000463	Albbruck	RAL
+8000464	Albersdorf	AAL
+8000466	Albersweiler (Pfalz)	RAR
+8000468	Albig	FAG
+8000471	Albshausen	FALS
+8000473	Albstadt-Ebingen	TAE
+8000474	Albstadt-Laufen Ort	TALO
+8000475	Albstadt-Lautlingen	TALT
+8000477	Aldekerk	KALK
+8000479	Kitzingen	NKN
+8000480	Ahrensburg-Gartenholz	AAHG
+8000481	Aldingen	TALD
+8000482	Aletshausen	MALH
+8000483	Alfeld (Leine)	HALF
+8000488	Algermissen	HALG
+8000489	Aligse	HALI
+8000491	Altenglan	SALG
+8000492	Allendorf (Dillkr)	FADD
+8000495	Alfter-Impekoven	KALI
+8000496	Allensbach	RAB
+8000498	Allersberg (Rothsee)	NALB
+8000499	Allmendingen	TALL
+8000500	Alpen	KALP
+8000501	Alpirsbach	RALP
+8000503	Biblis	FBL
+8000504	Altdorf West	NADW
+8000505	Alsenz	SAZ
+8000506	Alsheim	FAHM
+8000508	Altbach	TACH,TACHF
+8000509	Altdorf (b Nürnberg)	NAD
+8000511	Alte Veste	NAVE
+8000512	Alte Wöhr (Stadtpark)	AAW
+8000513	Altena (Westf)	EALN
+8000514	Altenahr	KALT
+8000515	Altenau (Bay)	MALT
+8000517	Altenbamberg	SAB
+8000518	Altenberge	EABG
+8000520	Felsberg-Altenbrunslar	FABL
+8000522	Hude	HHUD
+8000524	Altenerding	MANE
+8000525	Altenfeld (Rhön)	FATF
+8000526	Altengörs	AAT
+8000530	Altenhasungen	FAHN
+8000532	Lennestadt-Altenhundem	EA
+8000533	Altenmarkt (Alz)	MATM
+8000534	Muhr am See	NMS
+8000537	Altenseelbach	EASE
+8000538	Altenstadt (Hess)	FAST
+8000539	Altenstadt (Iller)	MASI
+8000540	Altenstadt (Waldnaab)	NALW
+8000544	Altglashütten-Falkau	RAT
+8000545	Althegnenberg	MAHB
+8000546	Altheim (Hess)	FAT
+8000547	Lauterecken-Grumbach	SLKG
+8000553	Morschen-Altmorschen	FAMO
+8000555	Altötting	MAT
+8000556	Altomünster	MAMT
+8000558	Alzey Süd	FAZS
+8000559	Altshausen	TAT
+8000561	Altstädten (Allgäu)	MATS
+8000562	Alttann	TATN
+8000563	Lebach	SLCH
+8000566	Amberg	NAM
+8000569	Münster-Amelsbüren	EAML
+8000571	Lippstadt	ELPP
+8000575	Amorbach	NAMB
+8000576	Ampfing	MAPF
+8000577,8079075	Amstetten (Württ)	TAM,TAM S
+8000578	Anderten-Misburg	HAMI
+8000579	Angermund	KANM
+8000580	Angersbach	FANG
+8000582	Annweiler am Trifels	RAN
+8000584	Anrath	KANR
+8000585	Langenlonsheim	SLN
+8000586	Langwedel	HLGW
+8000588	Anwanden	NAWN
+8000589	Anzefahr	FAZ
+8000590	Anzenkirchen	MAK
+8000595	Nottuln-Appelhülsen	EAPH
+8000596	Appenweier	RAP,RAPP
+8000597	Ardey	EARE
+8000599	Arfurt (Lahn)	FAF
+8000601	Bad Münstereifel Arloff	KARL
+8000602	Armsheim	FARM
+8000603	Arnbach	MANB
+8000605	Arnsberg (Westf)	EARB
+8000606	Arnschwang	NARG
+8000609	Bad Arolsen	FAR
+8000611	Arsbeck	KARS
+8000613	Arzberg (Oberfr)	NAZ
+8000615	Mainz-Kastel	FMK
+8000618	Aschaffenburg Hochschule	NAHF
+8000619	Aschaffenburg Süd	NASU
+8000621	Aschau (Chiemgau)	MASC
+8000623	Ascheberg (Westf)	EASB
+8000624	Aschendorf	HASD
+8000625	Asselheim	RASH
+8000627	Ashausen	AASN
+8000630	Asperg	TAX
+8000631	Neu-Edingen/Friedrichsfeld	RMF
+8000632	Assenheim (Oberhess)	FAS
+8000633	Aßlar	FAL
+8000634	Aßling (Oberbay)	MAG
+8000635	Assmannshausen	FAH
+8000638	Attendorn	EAT
+8000640	Miltenberg	NM
+8000644	Moers	KMO
+8000647	Aue-Wingeshausen	EAWN
+8000649	Auerbach (b Mosbach)	RACH
+8000651	Auersmacher	SAM
+8000653	Aufhausen (b Erding)	MAFE
+8000655	Aufhausen (Württ)	TAUF
+8000657	Auggen	RAUG
+8000658	Augsburg Haunstetterstraße	MAHA
+8000659	Augsburg Messe	MAGM
+8000660	Augsburg Morellstraße	MAMS
+8000661	Augsburg-Hochzoll	MAHZ,MAHZF,MAHZH
+8000662	Augsburg-Oberhausen	MAOB
+8000663	Monsheim	FMSH
+8000664	Augustfehn	HAUG
+8000667	Montabaur	FMT,FMTN
+8000668	Aumenau	FAUM
+8000669	Aumühle	AAH,AAMS
+8000671	Auringen-Medenbach	FAM
+8000672	Außenried	NAUR
+8000674	Auw an der Kyll	SAUW
+8000675	Aying	MAY
+8000677	Hückelhoven-Baal	KBA
+8000678	Baar-Ebenhausen	MBAE
+8000681	Babstadt	RBST
+8000683	Bacharach	FBCH
+8000685	Bachern	MBCN
+8000686	Bachheim	RBH
+8000687	Mülheim (Ruhr)-Styrum	EMRY,EMRYA
+8000688	Neufahrn (Niederbay)	MNFR
+8000689	Bad Abbach	NBAB
+8000690	Bad Aibling	MBAI
+8000691	Bad Bergzabern	RBZB
+8000694	Bad Breisig	KBRE
+8000696	Bad Aibling Kurpark	MBAK
+8000697	Bad Driburg (Westf)	HBDG
+8000698	Bad Dürkheim	RBDH
+8000701	Bad Ems	FEMS
+8000702	Bad Ems West	FEMW
+8000704	Bad Friedrichshall-Kochendorf	TBK
+8000706	Bad Wimpfen im Tal	TBWT
+8000707	Bad Griesbach	RBGR
+8000708	Bad Dürkheim-Trift	RBDT
+8000710	Bad Höhenstadt	MBHT
+8000711	Bad Hönningen	KHGB
+8000712	Bad Homburg	FHO
+8000713	Bad Honnef (Rhein)	KHBD
+8000714	Bad Kissingen	NBKI
+8000715	Bad König	FKI
+8000716	Bad Kohlgrub	MBKG
+8000717	Bad Kohlgrub Kurhaus	MBKK
+8000718	Bad Krozingen	RBKR
+8000720	Neumarkt-St. Veit	MNR
+8000721	Bad Liebenzell	TBLI
+8000724	Bad Mergentheim	TBMR
+8000725	Bad Münder (Deister)	HMDD
+8000726	Bad Münster am Stein	SBMS
+8000727	Bad Münstereifel	KMUE
+8000728	Bad Nauheim	FBNA
+8000729	Bad Neuenahr	KNEB
+8000730	Bad Neustadt (Saale)	NBNE
+8000731	Bad Niedernau	TBN
+8000732	Bad Oeynhausen	HOY
+8000733	Bad Oeynhausen Süd	HBOE
+8000734	Bad Peterstal	RBPL
+8000735	Bad Pyrmont	HPRT
+8000736	Bad Rappenau	RBRA
+8000737	Bad Reichenhall	MBRL
+8000738	Bad Reichenhall-Kirchberg	MBRK
+8000739	Bad Sachsa	HSCH
+8000740	Bad Salzdetfurth	HBSA
+8000741	Bad Salzhausen	FBSH
+8000742	Boppard-Bad Salzig	KSAL
+8000743	Bad Salzschlirf	FSF
+8000744	Bad Salzuflen	EBSU
+8000745	Bad Sassendorf	EBSA
+8000746	Bad Schussenried	TBSC
+8000749	Bad Schwartau	ASCH
+8000750	Bad Sebastiansweiler-Belsen	TBSB
+8000751	Bad Segeberg	ASB
+8000752	Bad Soden (Taunus)	FBSO
+8000753	Bad Sooden-Allendorf	FBSD
+8000754	Bad St Peter Süd	APSD
+8000755	Bad St Peter-Ording	APO
+8000756	Bad Steben	NBST
+8000757	Bad Teinach-Neubulach	TBT
+8000758	Bad Tölz	MBT
+8000759	Bad Salzdetfurth-Solebad	HBSK
+8000760	Bad Vilbel	FVL
+8000761	Bad Vilbel Süd	FVLS
+8000763	Bad Waldsee	TBWA
+8000764	Bad Wildungen	FBWD
+8000765	Bad Wimpfen	RBWF
+8000766	Bad Wimpfen-Hohenstadt	RBWH
+8000767	Bad Windsheim	NBWI
+8000768	Bad Wörishofen	MBWH
+8000770	Bad Zwischenahn	HZWI
+8000771	Baden-Baden Haueneberstein	RHEB
+8000772	Baddeckenstedt	HBAD
+8000773	Baden (Kr Verden)	HBDV
+8000774	Baden-Baden	RBB
+8000775	Baden-Baden Rebland	RBBL
+8000777	Bad Rappenau Kurpark	RBPK
+8000778	Bäumenheim	MBHM
+8000779	Allermöhe	AALH
+8000780	Bahrenfeld	ABAF
+8000781	Baierbrunn	MBAB
+8000783	Baiersdorf	NBD
+8000784	Balbersdorf	NBAF
+8000785	Baldham	MBDH
+8000786	Balduinstein	FBAD
+8000787	Balgheim	TBLH
+8000788	Balingen Süd	TBGS
+8000792	Baltersweiler	SBAL
+8000793	Balve	EBAV
+8000794	Bammental	RBAM
+8000796	Banteln	HBAN
+8000797	Bantorf	HBTF
+8000800	Norden	HNN
+8000801	Bardowick	ABAD,ABAW
+8000802	Barbelroth	RBRT
+8000804	Bargteheide	ABAE
+8000805	Barmbek	ABAG,ABAP
+8000807	Barnstorf (Han)	HBNF
+8000808	Barnten	HBNT
+8000810	Barrien	HBAR
+8000812	Barsinghausen	HBGH
+8000815	Hemmoor	AHEM
+8000818	Ochsenfurt	NOF
+8000821	Batzenhäusle	RBZE
+8000822	Batzhausen	NBH
+8000826	Baunach	NBAU
+8000827	Bavendorf	ABF
+8000828	Bayerbach	MBYB
+8000830	Bayerisch Eisenstein	NBEI
+8000831	Bayerisch Gmain	MBGM
+8000832	Leverkusen Chempark	KBAY
+8000834	Bayrischzell	MBZ
+8000840	Beckingen (Saar)	SBE
+8000842	Bedburg-Hau	KBH
+8000846	Beelen	EBEE
+8000850	Behringersdorf	NBEH
+8000851	Beienheim	FBEI
+8000853	Opladen	KOPL,KOPLM
+8000858	Beimerstetten	TBS
+8000859	Malsfeld-Beiseförth	FBEF
+8000860	Beldorf	ABE
+8000861	Bellheim Am Mühlbuckel	RBLN
+8000862	Bellenberg	MBNB
+8000863	Bellheim Bf	RBLH
+8000864	Bad Bellingen	RBEL
+8000865	Bempflingen	TBEM
+8000869	Benediktbeuern	MBEN
+8000870	Bengel	SBG
+8000871	Bennemühlen	HBML
+8000872	Bennigsen	HBEN
+8000873	Benningen (Neckar)	TBEN
+8000875	Ottweiler (Saar)	SOTW
+8000876	Pirmasens Nord	SPSN
+8000877	Bensheim-Auerbach	FBAU
+8000879	Bad Bentheim	HBTH
+8000880	Radolfzell	RRZ
+8000882	Beratzhausen	NBE
+8000885	Berchtesgaden Hbf	MBG
+8000887	Recklinghausen Süd	ERES
+8000888	Bergen (Oberbay)	MBE
+8000889	Bergenweiler	TBER
+8000890	Berg (Pfalz)	RBRG
+8000891	Schlüchtern	FSUE
+8000892	Berghausen	EBGA
+8000894	Berghausen (Pfalz)	RBGP
+8000899	Bergisch Gladbach	KBGG
+8000902	Bergtheim	NBHM
+8000904	Beringhausen	EBRH
+8000905	Beringstedt	ABGS
+8000907	Bad Berleburg	EBLB
+8000908	Berliner Tor	ABTS,ABTSB,ABTSL
+8000909	Bermatingen-Ahausen	RBAH
+8000911	Bernau a. Chiemsee	MBN
+8000913	Berne	HBER
+8000918	Bernried	MBER
+8000919	Bersenbrück	HBBR
+8000921	Berzhahn	FBEZ
+8000923	Besch	SBS
+8000925	Besigheim	TBE
+8000926	Besseringen	SBES
+8000927	Bestwig	EBWG
+8000928	Bettmannsäge	NBMS
+8000932	Beuggen	RBEU
+8000933	Beuron	TBEU
+8000934	Beutelsbach	TBTB
+8000935	Bad Bevensen	ABVS
+8000941	Bexbach	SBX
+8000942	Biberach (Baden)	RBI
+8000943	Biberach (Riß)	TBI
+8000944	Biberach Süd	TBIB
+8000945	Bichl	MBIC
+8000946	Bibelöd	MBID
+8000948	Bickenbach (Bergstr)	FBI
+8000951	Biebesheim	FBBM
+8000952	Biedenkopf	FBIK
+8000953	Bielefeld Ost	EBIO
+8000954	Biedenkopf Wirtschafts- und Wissenscampus	FBIZ
+8000955	Bienenbüttel	ABIL
+8000956	Bielefeld-Senne	EBIS
+8000957	Bieren-Rödinghausen	HROE
+8000959	Bieringen	TBIE
+8000961	Dortmund-Hörde	EDH
+8000962	Biessenhofen	MBIH,MBIHH
+8000963	Bietigheim (Baden)	RBIE
+8000965	Bietingen	RBGN
+8000966	Bigge	EBIG
+8000967	Bildstock	SBDS
+8000969	Billenhausen	MBIN
+8000970	Billerbeck	EBB
+8000971	Billwerder-Moorfleet	ABWM
+8000973	Binau	RBIN
+8000974	Bindlach	NBI
+8000975	Bingen-Gaulsheim	FBGG
+8000976	Bingen (Rhein) Stadt	FBGN
+8000977	Hagen-Vorhalle	EHGV
+8000978	Binolen	EBIN
+8000983	Birkelbach	EBKB
+8000984	Birkenau	RBRK
+8000985	Birkenbringhausen	FBBH
+8000988	Bad Birnbach	MBIB
+8000989	Birresborn	SBRB
+8000996	Maintal West	FBMR
+8000997	Bischofswiesen	MBI
+8000999	Bisingen	TBIS
+8001000	Bissendorf	HBSS
+8001002	Bittelbronn	TBIT
+8001003	Blaibach (Oberpf)	NBLA
+8001004	Blaichach (Allgäu)	MBLH
+8001005	Bitzfeld	TBIF
+8001006	Blankenberg (Sieg)	KBLB
+8001007	Blankenese	AB
+8001008	Blankenheim (Wald)	KBLH
+8001009	Blankenloch	RBAN
+8001013	Blaubeuren	TBL
+8001014	Blaufelden	TBLF
+8001015	Blaustein	TBLS
+8001017	Bleibach	RBLB
+8001018	Bleichenbach (Oberhess)	FBLH
+8001027	Blieskastel-Lautzkirchen	SBKL
+8001028	Blindheim	MBLM
+8001030	Wesel-Blumenkamp	EBKP
+8001032	Bobenheim	RBOB
+8001033	Bobingen	MBOB
+8001034	Bobstadt	FBST
+8001035	Bochum-Riemke	EBGZ,EBRI
+8001038	Bochum-Dahlhausen	EBDA
+8001039	Bochum-Ehrenfeld	EBOE
+8001043	Bockenheim-Kindenheim	RBOK
+8001045	Hamm-Bockum-Hövel	EBCK
+8001046	Bodelsberg	MBOD
+8001047	Bodelshausen	TBOD
+8001048	Bodenburg	HBBU
+8001049	Bad Bodendorf	KBOD
+8001050	Bodenfelde	HBOF
+8001051	Bodenmais	NBMA
+8001052	Bad Bodenteich	HBOD
+8001054	Bodenwöhr Nord	NBOE
+8001055	Böblingen	TBO
+8001056	Bödigheim	RBGH
+8001057	Böhl-Iggelheim	RBOE
+8001058	Böhmhof	NBHF
+8001059	Böhringen-Rickelshausen	RBER
+8001061	Bönen	EBEO
+8001063	Börßum	HBSM
+8001065	Senden-Bösensell	EBSL
+8001066	Bösperde	EBSP
+8001069	Bogen	NBO
+8001071	Bohmte	HBOM
+8001072	Boisheim	KBOI
+8001080	Bondorf (b Herrenberg)	TBD
+8001081	Bonn Helmholtzstraße	KBHH
+8001082	Bonn-Bad Godesberg	KBBG
+8001083	Bonn-Beuel	KBB
+8001084	Bonn-Duisdorf	KBD
+8001085	Bonn-Mehlem	KBM
+8001086	Bonn-Oberkassel	KBO
+8001088	Bonn-Endenich Nord	KBEC
+8001089	Bookholzberg	HBHB
+8001090	Bopfingen	TBP
+8001091	Bonn UN Campus	KBUN
+8001092	Bordesholm	ABRD
+8001093	Borgeln	EBOR
+8001095	Borgholzhausen	EBHS
+8001096	Steinfurt-Borghorst	EBGO
+8001097	Bork (Westf)	EBOK
+8001098	Borken (Hess)	FBOK
+8001104	Borsdorf (Hess)	FBO
+8001106	Wildeck-Bosserode	FBOS
+8001107	Bottrop-Boy	EBTB
+8001108	Bottrop-Vonderort	EBTV
+8001110	Bous (Saar)	SBO
+8001111	Boxberg-Wölchingen	TBOX
+8001112	Brachbach	EBRB
+8001113	Brachelen	KBRC
+8001118	Brake (b Bielefeld)	EBRA,EBRAH
+8001120	Brake (Unterweser)	HBKE
+8001121	Brakel (Kr Höxter)	HBKH,HBKL
+8001122	Bramsche	HBRM
+8001123	Bramstedt (b Syke)	HBRA
+8001129	Brannenburg	MBB
+8001130	Braubach	KBRB
+8001131	Bretten-Ruit	RBTI
+8001132	Leun/Braunfels	FBFS
+8001134	Braunschweig-Gliesmarode	HGLI
+8001135	Brebach	SBA
+8001136	Bredenbek	ABRB
+8001137	Marsberg Bredelar	EBDL
+8001138	Bretten-Rechberg	RBTN
+8001139	Bredstedt	ABST
+8001143	Breisach	RBRS
+8001147	Breitenbrunn (Schwab)	MBRN
+8001148	Miltenberg-Breitendiel	NBRE
+8001149	Breitengüßbach	NBG
+8001153	Breitscheidt (Kr Altenkirchen)	KBRS
+8001155	Bremen Neustadt	HBN
+8001156	Bremen-Burg	HBB
+8001157	Bremen-Hemelingen	HBHM
+8001159	Bremen-Lesum	HBL
+8001160	Bremen-Mahndorf	HBM
+8001161	Bremen-Oberneuland	HBON
+8001162	Bremen-Oslebshausen	HBOS
+8001163	Bremen-Schönebeck	HBSC
+8001164	Bremen-Sebaldsbrück	HBHS,HBSB
+8001165	Bremen-St Magnus	HBMG
+8001166	Bremen-Vegesack	HBV
+8001167	Bremen-Walle	HBWA
+8001168	Bremerhaven-Lehe	HBHL
+8001170	Bremerhaven-Wulsdorf	HBWU
+8001174	Wehr-Brennet	RBN
+8001176	Brettorf	HBRT
+8001177	Bretzenheim (Nahe)	SBRH
+8001178	Bretzfeld	TBZ
+8001179	Krumbach (Schwab) Schule	MKRS
+8001180	Breyell	KBRY
+8001182	Brilon Stadt	EBRS
+8001183	Ostbevern	EBRO
+8001185	Brockhöfe	HBRO
+8001186	Brohl	KBRO
+8001188	Lengede-Broistedt	HBST
+8001190	Brokstedt	ABRS
+8001191	Lörrach-Brombach/Hauingen	RBRM
+8001193	Kloster Bronnbach	TBR
+8001196	Bruchenbrücken	FBB
+8001198	Bruchhausen (b Ettlingen)	RBRH
+8001199	Bruchköbel	FBK
+8001200	Bruchmühlbach-Miesau	SBUM
+8001201	Bruchmühlen	HBUE
+8001203	Bruckberg	MBR
+8001205	Brucken	TBRU
+8001207	Bruckmühl	MBRM
+8001209	Ahrbrück	KBRU
+8001212	Bruchsal Sportzentrum	RBRP
+8001213	Lüdenscheid Brügge (Westf)	EBRU
+8001214	Bruchsal am Mantel	RBMT
+8001215	Brühl	KBR,KBR P
+8001221	Bubach	SBB
+8001223	Bubenreuth	NBTH
+8001225	Buchbrunn-Mainstockheim	NBM
+8001226	Buchen Ost	RBUO
+8001227	Buchen im Odenwald	RBUN
+8001228	Buchenau (Lahn)	FBNU
+8001229	Buchenau (Oberbay)	MBAU
+8001231	Buchenhain	MBHA
+8001234	Buchholz (Baden)	RBU
+8001235	Boppard-Buchholz	KBZ
+8001236	Dreieich-Buchschlag	FBUS,FBUSS
+8001237	Budenheim	FBUD
+8001238	Bübingen	SBN
+8001242	Büchenbach	NBUE
+8001244	Büches-Düdelsheim	FBDH
+8001245	Bückeburg	HBKB
+8001248	Schöneck-Büdesheim	FBHM
+8001249	Büdingen (Westerwald)	FBDW
+8001250	Büdingen (Oberhess)	FBDG
+8001252	Bühl (Baden)	RBUE
+8001256	Bürgeln	FBRG
+8001258	Büsenbachtal	ABUS
+8001259	Büsum	ABSM
+8001261	Büttgen	KBUT
+8001262	Buggingen	RBGG
+8001264	Buir	KBUH
+8001265	Brunnen	MBRU
+8001266	Buldern	EBUD
+8001267	Bullay (DB)	SBY
+8001268	Burbach (Kr Siegen)	EBUR
+8001271	Burg (Dillkr) Nord	FBUN
+8001273	Burg (Dithm)	ABR
+8001276	Burgau (Schwab)	MBGU
+8001277	Burgbernheim	NBUM
+8001278	Burgbernheim-Wildbad	NBUW
+8001279	Burgdorf (Han)	HBGD
+8001283	Burghaun (Kr Hünfeld)	FBUH
+8001284	Burghausen	MBUH
+8001285	Burgheim	MBGH
+8001287	Burgholzhausen v d Höhe	FBGH
+8001288	Burgkirchen	MBGK
+8001289	Burgkunstadt	NBK
+8001290	Burglauer	NBUR
+8001293	Burgsinn	NBN
+8001296	Burgstall (Murr)	TBU
+8001297	Burgthann	NBUT
+8001298	Regensburg-Burgweinting	NBWH,NROS
+8001301	Burhafe	HBUR
+8001302	Burbach Mitte	SSHI
+8001308	Düsseldorf-Eller Mitte	KDEM
+8001310	Buttenheim	NBT
+8001312	Butzbach	FBZ
+8001315	Buxtehude	ABX
+8001316	Cadenberge	ACD
+8001317	Cadolzburg	NCA
+8001318	Calberlah	HCAL
+8001319	Caldern	FCLD
+8001322	Bad Camberg	FCA
+8001323	Capelle (Westf)	ECP
+8001327	Castrop-Rauxel Hbf	ECA
+8001328	Castrop-Rauxel Süd	ECAS,ECASP
+8001329	Castrop-Rauxel-Merklinde	ECME
+8001330	Cham (Oberpf)	NCH
+8001331	Chamerau	NCHA
+8001333	Coburg-Beiersdorf	NCBD
+8001334	Coburg Nord	NCN
+8001335	Clarholz	ECOH
+8001337	Cloppenburg	HCLP
+8001338	Coburg	NC
+8001339	Coburg-Neuses	NCNS
+8001340	Cochem (Mosel)	SCOC
+8001341	Contwig	SCN
+8001342	Coppenbrügge	HCOP
+8001343	Coesfeld Schulzentrum	ECFS
+8001347	Creidlitz	NCR
+8001348	Creußen (Oberfr)	NCRE
+8001352	Cuxhaven	ACV
+8001354	Dachau Bahnhof	MDA
+8001355	Dachau Stadt	MDAS
+8001357	Dahl	EDHL
+8001358	Dahlbruch	EDAB
+8001359	Dahlem (Eifel)	KDAM
+8001360	Dahlenburg	ADL
+8001362	Dahlerbrück	EDAK
+8001365	Dalheim	KDAL
+8001366	Dallau	RDL
+8001372	Dannenberg Ost	ADB
+8001373	Darching	MDAR
+8001375	Darmstadt Nord	FDN
+8001376	Darmstadt Ost	FDO
+8001377	Darmstadt Süd	FDS
+8001378	Darmstadt-Arheilgen	FDA
+8001379	Darmstadt-Eberstadt	FDE
+8001380	Darmstadt-Kranichstein	FDK
+8001382	Dasing	MDAG
+8001384	Dattenfeld (Sieg)	KDAT
+8001386	Darmstadt-Lichtwiese	FDAL
+8001387	Dauenhof	ADH
+8001388	Daufenbach	SDF
+8001389	Dausenau	FDSU
+8001390	Davensberg	EDVB
+8001392	Dedenhausen	HDEH
+8001393	Dedensen / Gümmer	HDED
+8001394	Dedinghausen	EDED
+8001397	Deggendorf Hbf	NDG
+8001399	Deidesheim	RDM
+8001400	Deining (Oberpf)	NDE
+8001404	Deisenhofen	MDS
+8001405	Deißlingen Mitte	TDLM
+8001406	Dellfeld	SDE
+8001407	Dellfeld Ort	SDEO
+8001414	Densborn	SDBO
+8001415	Denzlingen	RDZ
+8001416	Weilerswist-Derkum	KDEK
+8001417	Dernau	KDEA
+8001418	Dernbach (Westerw)	KDEB
+8001420	Detmold	EDTM
+8001421	Dettelbach Bahnhof	NDEB
+8001427	Dettingen (Main)	FDET
+8001428	Dettingen (Teck)	TDT
+8001429	Dettum	HDEM
+8001430	Deuerling	NDN
+8001432	Deuten	EDEU
+8001435	Diebach	NDIE
+8001438	Diebsteich	ADT
+8001439	Diedorf (Schwab)	MDID
+8001443	Diepholz	HDIP
+8001447	Dießen	MDIN
+8001448	Dienheim	FDHM
+8001450	Dietersheim	NDT
+8001454	Dietmannsried	MDRD
+8001455	Dietzenbach-Mitte	FDZM
+8001456	Dietzenbach Bahnhof	FDZ
+8001457	Diez	FDIZ
+8001458	Diez Ost	FDIO
+8001459	Dietzenbach-Steinberg	FDZS
+8001460	Dillbrecht	FDBT
+8001463	Dillingen (Donau)	MDIL
+8001465	Hamminkeln-Dingden	EDGD
+8001466	Dingolfing	MDIF
+8001468	Dinkelscherben	MDKS
+8001469	Dinslaken	EDIN
+8001470	Dirmingen	SDIR
+8001471	Dissen-Bad Rothenfelde	HDBR
+8001472	Distelhausen	TDIH

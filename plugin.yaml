@@ -1,0 +1,9 @@
+name: snelf-db
+version: 0.1.0
+description: "Read-only DB OpenBoards journey lookup and persistent disruption monitoring."
+author: makucode
+hooks: []
+provides_tools:
+  - db_station
+  - db_board
+  - db_watch
